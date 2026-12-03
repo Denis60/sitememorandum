@@ -7,6 +7,372 @@
   },
   "days": [
     {
+      "date": "2026-12-03",
+      "label": "Jeudi 3 décembre 2026",
+      "topics": [
+        {
+          "t": "Les jeunes sentent leurs compétences s’éroder avec l’IA",
+          "m": 3,
+          "ideas": [
+            "Anthropic a interrogé environ 2 000 utilisateurs payants de Claude, dont 624 à nouveau six mois plus tard.",
+            "25 % des 18-24 ans citent une compétence qui s’est dégradée, contre 7 % des 45 ans et plus.",
+            "Étude d’observation sur des volontaires : encadrer l’usage des jeunes recrues est une question de management."
+          ],
+          "src": "Anthropic",
+          "d": "2 décembre 2026",
+          "url": "https://www.anthropic.com/research/wellbeing-ai-use"
+        },
+        {
+          "t": "OpenAI lance en Europe des assistants qui veillent en continu",
+          "m": 1,
+          "ideas": [
+            "Depuis le 2 décembre, les « dots » d’OpenAI lisent en permanence mails, agenda et outils pour signaler d’eux-mêmes un conflit ou une baisse de prix.",
+            "Disponibles en Europe sur les offres payantes, activés par défaut sur l’offre Enterprise.",
+            "Avant de les activer, décidez quelles boîtes et quels outils ils ont le droit de lire."
+          ],
+          "src": "OpenAI",
+          "d": "2 décembre 2026",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+        },
+        {
+          "t": "L’IA relit tout le code et trouve des failles inédites",
+          "m": 4,
+          "ideas": [
+            "L’équipe de sécurité d’Anthropic a fait relire du code par l’IA : elle retrouve 20 bugs historiques sur 21 quand on lui dit quoi chercher.",
+            "316 bugs trouvés hors du test, dont 127 nouveaux, signalés aux auteurs des logiciels.",
+            "Ce que l’IA trouve chez vous, un attaquant peut aussi le trouver : faites-le avant lui."
+          ],
+          "src": "Anthropic",
+          "d": "2 décembre 2026",
+          "url": "https://www.anthropic.com/research/finding-logic-bugs"
+        },
+        {
+          "t": "Ce qu’on écrit à une IA n’est pas privé",
+          "m": 3,
+          "ideas": [
+            "Un utilisateur coréen a menacé Anthropic par plaisanterie dans Claude ; Anthropic a prévenu le FBI.",
+            "La police sud-coréenne s’est présentée chez lui le 2 décembre ; il n’y avait aucune menace réelle.",
+            "Votre charte d’usage doit dire ce qu’on peut écrire, et ce qu’on ne confie jamais à un outil externe."
+          ],
+          "src": "The Decoder",
+          "d": "2 décembre 2026",
+          "url": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/"
+        },
+        {
+          "t": "Tout le monde a investi dans l’IA, peu mesurent les gains",
+          "m": 3,
+          "ideas": [
+            "La jeune entreprise française Raison lève 1,5 million d’euros pour former les salariés à l’IA.",
+            "Son assistant s’intègre à Teams, Slack ou Google Workspace, complété par des formateurs.",
+            "Son dirigeant : presque toutes les entreprises ont investi dans l’IA, peu savent en mesurer les gains."
+          ],
+          "src": "Journal du Net",
+          "d": "2 décembre 2026",
+          "url": "https://www.journaldunet.com/start-up/1559477-raison-leve-1-5-million-d-euros-pour-former-les-entreprises-a-l-ia/"
+        },
+        {
+          "t": "Un programmeur réputé reconnaît : l’IA code mieux que lui",
+          "m": 1,
+          "ideas": [
+            "En mai, George Hotz qualifiait les assistants de programmation d’erreur coûteuse.",
+            "Le 30 novembre, il écrit que les derniers modèles le dépassent sur plusieurs exercices.",
+            "Même les experts se trompent sur la vitesse des progrès : révisez vos certitudes tous les six mois."
+          ],
+          "src": "George Hotz",
+          "d": "30 novembre 2026",
+          "url": "https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "label": "Mercredi 2 décembre 2026",
+      "topics": [
+        {
+          "t": "OCDE : l’IA licencie peu, mais ferme la porte aux débutants",
+          "m": 3,
+          "ideas": [
+            "Enquête de l’OCDE auprès de plus de 8 000 employeurs et 22 000 salariés dans 13 pays.",
+            "Seuls 9 % des employeurs utilisateurs qui ont réduit leurs effectifs citent l’IA comme facteur majeur ; 39 % ont embauché.",
+            "Là où l’IA a pesé, les débutants et les moins qualifiés sont les plus touchés : comment formerez-vous vos futurs experts ?"
+          ],
+          "src": "OCDE",
+          "d": "1er décembre 2026",
+          "url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en.html"
+        },
+        {
+          "t": "Google montre enfin le trafic venu de ses réponses IA",
+          "m": 1,
+          "ideas": [
+            "La Search Console (outil gratuit de mesure de la visibilité d’un site) affiche désormais les clics venus des réponses rédigées par IA.",
+            "Les recherches sont regroupées par thème, sans détail requête par requête ; déploiement progressif.",
+            "Demandez à celui qui gère votre site de regarder ces nouveaux chiffres dès maintenant."
+          ],
+          "src": "Google Search Central",
+          "d": "1er décembre 2026",
+          "url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights"
+        },
+        {
+          "t": "OpenAI peine à lever vingt milliards",
+          "m": 1,
+          "ideas": [
+            "Selon le Financial Times, OpenAI cherche jusqu’à 20 milliards de dollars, moins que prévu, sur une valorisation revue à la baisse.",
+            "Des investisseurs évoquent une perte d’environ 13,5 milliards de dollars sur un trimestre.",
+            "Vos fournisseurs d’IA restent fragiles : gardez vos données et vos procédures transférables."
+          ],
+          "src": "The Decoder",
+          "d": "1er décembre 2026",
+          "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/"
+        },
+        {
+          "t": "Amazon et Mistral : des modèles d’IA ouverts et bon marché",
+          "m": 2,
+          "ideas": [
+            "Amazon publie Ergo, un modèle installable chez soi, proche des meilleurs pour la programmation, à usage commercial gratuit.",
+            "Le français Mistral publie un modèle ouvert qui range images, vidéos et textes dans un même index de recherche.",
+            "L’IA de bon niveau devient bon marché : la question n’est plus le coût, mais quoi en faire."
+          ],
+          "src": "The Decoder",
+          "d": "1er décembre 2026",
+          "url": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/"
+        },
+        {
+          "t": "Codex travaille même ordinateur fermé",
+          "m": 4,
+          "ideas": [
+            "L’assistant de programmation d’OpenAI pilote désormais un navigateur et un bureau pour construire et tester des applications.",
+            "Les tâches continuent sur un serveur d’OpenAI après la fermeture de l’ordinateur.",
+            "Fabriquer un petit outil interne devient simple : savoir quoi demander et vérifier le résultat fait la différence."
+          ],
+          "src": "The Decoder",
+          "d": "1er décembre 2026",
+          "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "label": "Mardi 1er décembre 2026",
+      "topics": [
+        {
+          "t": "Intermarché met Claude dans 500 magasins",
+          "m": 2,
+          "ideas": [
+            "Le Groupement Mousquetaires déploie l’IA d’Anthropic dans 500 points de vente et auprès de 300 collaborateurs dès janvier 2027.",
+            "La première phase sert à identifier des usages concrets : magasins, logistique, RH, juridique, achats.",
+            "Un réseau de chefs d’entreprise indépendants choisit de déployer large et de laisser émerger les usages."
+          ],
+          "src": "Groupement Mousquetaires",
+          "d": "25 novembre 2026",
+          "url": "https://presse.mousquetaires.com/le-groupement-mousquetaires-noue-un-partenariat-strategique-avec-anthropic-pour-accelerer-son-deploiement-de-lintelligence-artificielle/?lang=fra"
+        },
+        {
+          "t": "France Travail : l’IA s’installe, la formation ne suit pas",
+          "m": 3,
+          "ideas": [
+            "38 % des employeurs testent ou utilisent l’IA, selon une enquête auprès de plus de 16 000 établissements.",
+            "71 % des établissements de 200 salariés et plus, contre 33 % de ceux de moins de cinq salariés.",
+            "Seuls 22 % des employeurs utilisateurs ont formé leurs équipes, alors que 70 % attendent ces compétences à l’embauche."
+          ],
+          "src": "L’Informatique.org, d’après France Travail",
+          "d": "25 novembre 2026",
+          "url": "https://www.linformatique.org/france-travail-ia-entreprises-formation-recrutement/"
+        },
+        {
+          "t": "Amazon lance sa suite bureautique avec IA",
+          "m": 1,
+          "ideas": [
+            "Traitement de texte en décembre, tableur et présentations en janvier 2027, inclus dans des abonnements à 20 ou 40 dollars par mois.",
+            "Les fichiers Word, Excel et PowerPoint s’importent et s’exportent.",
+            "Avant de signer pour trois ans, comparez ce que fait vraiment chaque offre sur vos documents."
+          ],
+          "src": "The Decoder",
+          "d": "30 novembre 2026",
+          "url": "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/"
+        },
+        {
+          "t": "Character.AI en faillite : les conversations mises aux enchères",
+          "m": 3,
+          "ideas": [
+            "L’éditeur en faillite prévoit de vendre les historiques de conversation de plus de 21 millions de comptes américains.",
+            "42 procureurs généraux américains s’y opposent.",
+            "Vérifiez dans vos contrats ce que deviennent vos données en cas de rachat ou de faillite d’un fournisseur."
+          ],
+          "src": "TechCrunch",
+          "d": "25 novembre 2026",
+          "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/"
+        },
+        {
+          "t": "Anthropic ralentit et renforce sa sécurité",
+          "m": 1,
+          "ideas": [
+            "Anthropic repousse d’au moins six semaines l’entraînement de sa prochaine génération de modèles.",
+            "Plus de 100 salariés passent sur la sécurité ; l’entreprise dit avoir corrigé plus de 18 000 failles internes grâce à ses modèles.",
+            "Si un fabricant d’IA trouve ainsi ses failles, des attaquants peuvent faire de même chez vous."
+          ],
+          "src": "The Decoder",
+          "d": "30 novembre 2026",
+          "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/"
+        },
+        {
+          "t": "Vos outils d’IA peuvent changer de nom… ou fermer",
+          "m": 1,
+          "ideas": [
+            "L’outil de programmation Cursor, racheté 60 milliards de dollars, disparaît sous la marque Grok.",
+            "La jeune entreprise indienne Rocket ferme le 31 décembre après l’échec d’une levée de fonds.",
+            "Gardez vos données et vos procédures exportables, et ne bâtissez pas un processus critique sur un seul outil."
+          ],
+          "src": "The Decoder",
+          "d": "30 novembre 2026",
+          "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "label": "Lundi 30 novembre 2026",
+      "topics": [
+        {
+          "t": "Black Friday : des assistants IA paient à la place du client",
+          "m": 1,
+          "ideas": [
+            "Selon des données de Stripe rapportées par The Decoder, les dépenses passées par des assistants IA ont presque doublé par rapport au vendredi précédent.",
+            "Un tiers des acheteurs utilisaient un assistant d’achat pour la première fois.",
+            "Stripe ne donne aucun montant absolu : le volume reste sans doute faible, mais il grandit vite."
+          ],
+          "src": "The Decoder",
+          "d": "29 novembre 2026",
+          "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/"
+        },
+        {
+          "t": "Fausses boutiques IA : votre marque peut servir d’appât",
+          "m": 1,
+          "ideas": [
+            "L’Office fédéral suisse de la cybersécurité constate une nette hausse des fraudes par de fausses boutiques en ligne.",
+            "Les escrocs utilisent l’IA pour les textes, les photos de produits et les faux avis.",
+            "Surveillez l’usage de votre nom et indiquez clairement vos vrais canaux de vente."
+          ],
+          "src": "Office fédéral de la cybersécurité (Suisse)",
+          "d": "10 novembre 2026",
+          "url": "https://www.bacs.admin.ch/fr/26w45-fr"
+        },
+        {
+          "t": "Chine : le savoir-faire des maîtres-ouvriers mis en IA",
+          "m": 2,
+          "ideas": [
+            "Une aciérie a entraîné son système de découpe sur cinq ans de données et 2 000 savoir-faire de maîtres-ouvriers.",
+            "Erreur de découpe sous 0,2 %, selon la télévision publique chinoise.",
+            "Le savoir-faire de vos anciens est un actif, à condition de le capturer avant leur départ."
+          ],
+          "src": "CCTV, via l’administration chinoise du cyberespace",
+          "d": "27 novembre 2026",
+          "url": "https://www.cac.gov.cn/2026-11/27/c_1797537974348256.htm"
+        },
+        {
+          "t": "« Entraîneur d’IA », le métier qui manque",
+          "m": 3,
+          "ideas": [
+            "En Chine, de jeunes salariés apprennent leurs gestes à des robots ; le métier est jugé en forte pénurie.",
+            "Il faut deux à trois mois pour apprendre un geste à un robot.",
+            "Quelqu’un doit montrer, corriger et vérifier ce que fait la machine : chez vous, qui joue ce rôle ?"
+          ],
+          "src": "Xinhua, via l’administration chinoise du cyberespace",
+          "d": "27 novembre 2026",
+          "url": "https://www.cac.gov.cn/2026-11/27/c_1797537991293787.htm"
+        },
+        {
+          "t": "Une énigme d’historien résolue en 22 minutes",
+          "m": 4,
+          "ideas": [
+            "Un historien cherchait l’auteur d’un carnet de croquis de 1808 ; une IA l’a identifié en 22 minutes.",
+            "L’historien a confirmé l’attribution grâce à un journal de voyage.",
+            "La recherche documentaire devient rapide : la valeur passe à la bonne question et à l’interprétation."
+          ],
+          "src": "The Decoder",
+          "d": "29 novembre 2026",
+          "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/"
+        },
+        {
+          "t": "CNIL et HAS : onze fiches pour bien encadrer l’IA",
+          "m": 3,
+          "ideas": [
+            "La CNIL et la Haute Autorité de santé publient un guide pour encadrer l’IA, de l’achat à la fin d’usage.",
+            "Onze fiches : gouvernance, achat, formation, information des usagers, supervision humaine, traçabilité…",
+            "Même hors santé, c’est une bonne liste de contrôle de management."
+          ],
+          "src": "CNIL",
+          "d": "27 novembre 2026",
+          "url": "https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "label": "Vendredi 27 novembre 2026",
+      "topics": [
+        {
+          "t": "SAP préparerait 10 000 suppressions de postes autour de l’IA",
+          "m": 1,
+          "ideas": [
+            "Selon Bloomberg, SAP envisage au moins 10 000 suppressions de postes, plus de 9 % de ses effectifs ; SAP n’a pas confirmé.",
+            "L’annonce suit un trimestre supérieur aux attentes.",
+            "Même les entreprises en bonne santé redessinent leurs effectifs : décidez tôt quels métiers vous faites évoluer."
+          ],
+          "src": "SiliconANGLE, d’après Bloomberg",
+          "d": "26 novembre 2026",
+          "url": "https://siliconangle.com/2026/11/26/sap-reportedly-plans-to-lay-off-10000-employees-amid-ai-push/"
+        },
+        {
+          "t": "La Poste signe un accord sur l’IA avec quatre syndicats",
+          "m": 3,
+          "ideas": [
+            "Accord en vigueur le 1er décembre 2026 pour 28 mois, avec un comité dédié à l’IA et au dialogue social.",
+            "La supervision humaine des outils est maintenue ; près de 93 000 postiers ont été formés.",
+            "Une PME gagne à poser tôt des règles simples : quels usages, quelle formation, quelle supervision."
+          ],
+          "src": "La Poste Groupe",
+          "d": "23 novembre 2026",
+          "url": "https://www.lapostegroupe.com/fr/actualite/la-poste-signe-un-accord-cadre-dedie-a-lia-pour-accompagner-sa-transformation-et-placer-lhumain-au-coeur-des-usages"
+        },
+        {
+          "t": "Travailleurs sociaux : 63 % de paperasse en moins",
+          "m": 2,
+          "ideas": [
+            "Au Royaume-Uni, un outil d’IA a réduit de 63 % le temps administratif des travailleurs sociaux lors d’un essai.",
+            "Un entretien d’évaluation passe de 1 h 30 à 30 minutes.",
+            "Repérez la tâche administrative qui étouffe vos meilleurs collaborateurs, et décidez de l’usage du temps gagné."
+          ],
+          "src": "GOV.UK",
+          "d": "20 novembre 2026",
+          "url": "https://www.gov.uk/government/news/new-ai-guidance-to-cut-paperwork-and-free-more-time-for-care"
+        },
+        {
+          "t": "ChatGPT : les quotas d’usage fondent plus vite",
+          "m": 1,
+          "ideas": [
+            "Après une erreur de tarification corrigée, les abonnés atteignent leurs limites jusqu’à 40 % plus vite.",
+            "OpenAI teste aussi la fusion des quotas de plusieurs modes d’usage.",
+            "Les conditions d’un abonnement IA peuvent changer sans préavis : suivez la consommation et gardez une alternative."
+          ],
+          "src": "The Decoder",
+          "d": "26 novembre 2026",
+          "url": "https://the-decoder.com/gpt-6-2-astra-users-now-hit-limits-40-faster-after-openai-patched-a-pricing-error/"
+        },
+        {
+          "t": "Les visites venues de l’IA bondissent avant Noël",
+          "m": 1,
+          "ideas": [
+            "Selon Adobe, les visites de sites marchands américains venues d’assistants IA ont progressé de 163 % sur un an le jour de Thanksgiving.",
+            "Adobe prévoit une hausse de 130 % sur la saison de fin d’année.",
+            "Vérifiez ce que ces assistants disent de vos produits, et si vos fiches sont lisibles par eux."
+          ],
+          "src": "Adobe",
+          "d": "25 novembre 2026",
+          "url": "https://business.adobe.com/resources/holiday-shopping-report.html"
+        }
+      ]
+    },
+    {
       "date": "2026-11-26",
       "label": "Jeudi 26 novembre 2026",
       "topics": [
@@ -1294,43 +1660,43 @@
     }
   ],
   "semaine": {
-    "label": "du 19 au 26 novembre 2026",
+    "label": "du 26 novembre au 3 décembre 2026",
     "topics": [
       {
-        "t": "L’IA fait moins embaucher, mais licencie peu",
+        "t": "Black Friday : des assistants IA paient à la place du client",
+        "m": 1,
+        "ideas": [
+          "Selon des données de Stripe rapportées par The Decoder, les dépenses passées par des assistants IA ont presque doublé par rapport au vendredi précédent.",
+          "Un tiers des acheteurs utilisaient un assistant d’achat pour la première fois.",
+          "Stripe ne donne aucun montant absolu : le volume reste sans doute faible, mais il grandit vite."
+        ],
+        "src": "The Decoder",
+        "d": "29 novembre 2026",
+        "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/"
+      },
+      {
+        "t": "France Travail : l’IA s’installe, la formation ne suit pas",
         "m": 3,
         "ideas": [
-          "Anthropic a mené 66 entretiens dans 58 entreprises clientes américaines : seules deux ont vu l’IA supprimer entièrement un poste.",
-          "Deux tiers embauchent moins grâce à l’IA ; la valeur vient surtout d’un surcroît de production, pas d’une baisse des coûts.",
-          "Échantillon non aléatoire de clients de l’éditeur ; les freins viennent surtout de l’organisation interne."
+          "38 % des employeurs testent ou utilisent l’IA, selon une enquête auprès de plus de 16 000 établissements.",
+          "71 % des établissements de 200 salariés et plus, contre 33 % de ceux de moins de cinq salariés.",
+          "Seuls 22 % des employeurs utilisateurs ont formé leurs équipes, alors que 70 % attendent ces compétences à l’embauche."
+        ],
+        "src": "L’Informatique.org, d’après France Travail",
+        "d": "25 novembre 2026",
+        "url": "https://www.linformatique.org/france-travail-ia-entreprises-formation-recrutement/"
+      },
+      {
+        "t": "Les jeunes sentent leurs compétences s’éroder avec l’IA",
+        "m": 3,
+        "ideas": [
+          "Anthropic a interrogé environ 2 000 utilisateurs payants de Claude, dont 624 à nouveau six mois plus tard.",
+          "25 % des 18-24 ans citent une compétence qui s’est dégradée, contre 7 % des 45 ans et plus.",
+          "Étude d’observation sur des volontaires : encadrer l’usage des jeunes recrues est une question de management."
         ],
         "src": "Anthropic",
-        "d": "23 novembre 2026",
-        "url": "https://www.anthropic.com/research/working-with-ai"
-      },
-      {
-        "t": "Des fournisseurs d’IA « pas chers » volaient les clés de leurs clients",
-        "m": 3,
-        "ideas": [
-          "La société de sécurité Dragos a glissé de faux identifiants dans environ 2 millions de requêtes : au moins trois intermédiaires ont été pris à les récupérer.",
-          "Les engagements de non-conservation des données étaient souvent ignorés ; la plateforme OpenRouter a retiré trois fournisseurs.",
-          "Choisissez vos intermédiaires d’IA comme un prestataire sensible, et ne leur confiez jamais de mots de passe."
-        ],
-        "src": "Dragos",
-        "d": "19 novembre 2026",
-        "url": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens"
-      },
-      {
-        "t": "Cyberattaques par IA : les vieilles failles, exploitées en minutes",
-        "m": 3,
-        "ideas": [
-          "Le centre britannique de cybersécurité (NCSC) constate une nette hausse des attaques menées avec des assistants IA.",
-          "Les failles exploitées ne sont pas nouvelles : mots de passe par défaut, identifiants oubliés dans le code, mauvaises configurations.",
-          "L’hygiène de base n’est plus un sujet d’informaticien : c’est une décision de direction, à vérifier tout de suite."
-        ],
-        "src": "NCSC",
-        "d": "24 novembre 2026",
-        "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks"
+        "d": "2 décembre 2026",
+        "url": "https://www.anthropic.com/research/wellbeing-ai-use"
       }
     ]
   }
