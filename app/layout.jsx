@@ -2,6 +2,7 @@ import './globals.css';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
 import GlossaireAjust from '../components/GlossaireAjust';
+import AgentMemorandum from '../components/AgentMemorandum';
 import { SITE } from '../lib/site';
 
 export const metadata = {
@@ -40,6 +41,7 @@ export default function RootLayout({ children }) {
         <main id="contenu">{children}</main>
         <Footer />
         <GlossaireAjust />
+        <AgentMemorandum />
       </body>
     </html>
   );

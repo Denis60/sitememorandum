@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import DiagSection from '../components/DiagSection';
 import { Terme } from '../lib/glossaire';
-import ChatReferences from '../components/ChatReferences';
+import { OuvrirAgent } from '../components/AgentMemorandum';
 import { Label, Chiffres, FilVeille, Realisations, Interventions, VeilleSemaine, Secteurs, Cas, Articles, Clients, SEMAINE, SITE } from '../components/Maquette';
 
 export default function Home() {
@@ -53,7 +53,7 @@ export default function Home() {
 
       <section className="band tint">
         <div className="wrap stack lg">
-          <div className="mq-head"><div className="stack"><Label>Références</Label><h2 className="h2">Des PME aux <em>grands groupes</em> industriels.</h2></div><ChatReferences variante="integre" /></div>
+          <div className="mq-head"><div className="stack"><Label>Références</Label><h2 className="h2">Des PME aux <em>grands groupes</em> industriels.</h2></div><OuvrirAgent className="btn gold chatref-integre" question="Quelles références avez-vous pour une entreprise comme la mienne ?">Interroger nos références</OuvrirAgent></div>
           <Clients />
           <Cas seen={seen} />
           <Link className="link" href="/references/">Autres références des 12 derniers mois →</Link>
