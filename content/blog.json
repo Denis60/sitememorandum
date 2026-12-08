@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "theme": "Décider et piloter l’IA",
+      "titre": "Brancher l’IA ne suffit pas : la leçon de l’électricité",
+      "statut": "publie",
+      "slug": "brancher-ia-ne-suffit-pas-lecon-electricite",
+      "date": "2026-12-08",
+      "accroche": "Comme l’électricité en 1880, l’IA ne rapporte pas tant qu’on la branche sur l’organisation existante. Trois arbitrages reviennent au dirigeant.",
+      "auteur": "denis"
+    },
+    {
       "theme": "Enseignements de la veille",
       "titre": "Votre prochain client passera peut-être par une IA",
       "statut": "publie",
