@@ -7,6 +7,336 @@
   },
   "days": [
     {
+      "date": "2026-12-10",
+      "label": "Jeudi 10 décembre 2026",
+      "topics": [
+        {
+          "t": "L’IA bouleverse les emplois, pour un effet net presque nul",
+          "m": 1,
+          "ideas": [
+            "Selon le Forum économique mondial (plus de 1 500 employeurs, 55 pays), 217 millions d’emplois seraient créés et 128 millions détruits d’ici 2032.",
+            "L’IA pousse dans les deux sens, pour un effet net d’environ 0,4 million d’emplois.",
+            "Savoir travailler avec l’IA est la compétence la plus attendue et l’une des plus dures à recruter : il faut la former en interne."
+          ],
+          "src": "Forum économique mondial",
+          "d": "3 décembre 2026",
+          "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2027"
+        },
+        {
+          "t": "Google ouvre son assistant d’entreprise aux modèles concurrents",
+          "m": 4,
+          "ideas": [
+            "Google déploie dans le monde son agent Gemini (une IA qui enchaîne seule plusieurs actions) pour les entreprises.",
+            "Il choisit le modèle selon la tâche, y compris ceux de Claude (Anthropic) ; ceux d’OpenAI suivront.",
+            "Il se branche sur Google Workspace, Microsoft 365, Salesforce et Slack : le choix du modèle compte moins que celui des tâches à lui confier."
+          ],
+          "src": "The Decoder",
+          "d": "9 décembre 2026",
+          "url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/"
+        },
+        {
+          "t": "Cybersécurité : les entreprises ont des semaines de retard",
+          "m": 3,
+          "ideas": [
+            "Selon le cabinet SACR, les IA autonomes trouvent désormais les failles en masse.",
+            "Les entreprises mettent encore des semaines à les corriger.",
+            "En cause : des responsabilités floues et des contrôles superficiels. C’est l’organisation qui fait défaut, pas l’outil."
+          ],
+          "src": "The Decoder",
+          "d": "9 décembre 2026",
+          "url": "https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/"
+        },
+        {
+          "t": "DRH : à l’aise avec l’IA, mais sans cadre",
+          "m": 3,
+          "ideas": [
+            "Selon une enquête Odoxa auprès de plus de 400 DRH, 91 % disent maîtriser l’IA générative.",
+            "D’après un baromètre Sopra Steria Next, 61 % l’utilisent pour présélectionner des candidats et 70 % n’ont pas de cadre formel.",
+            "Trier des CV avec l’IA relève du « haut risque » de l’AI Act, obligations reportées à décembre 2027 : le temps de poser des règles."
+          ],
+          "src": "Journal du Net",
+          "d": "9 décembre 2026",
+          "url": "https://www.journaldunet.com/intelligence-artificielle/1559991-ia-en-rh-91-de-drh-a-l-aise-mais-sans-gouvernance/"
+        },
+        {
+          "t": "Le marquage des textes de ChatGPT ne résiste pas à une retouche",
+          "m": 3,
+          "ideas": [
+            "OpenAI publie son filigrane (marque invisible) pour repérer les textes écrits par ChatGPT : détecté dans environ 90 % des textes non modifiés.",
+            "En supprimant un mot sur cinq, la détection tombe à 47 %.",
+            "Aucun outil ne dit de façon fiable si un texte vient d’une IA : mieux vaut des règles d’usage claires."
+          ],
+          "src": "The Decoder",
+          "d": "9 décembre 2026",
+          "url": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "label": "Mercredi 9 décembre 2026",
+      "topics": [
+        {
+          "t": "L’IA fait gagner du temps à une petite minorité",
+          "m": 3,
+          "ideas": [
+            "Selon une enquête de Northeastern auprès de 20 275 actifs américains, 55 % n’utilisent pas l’IA régulièrement au travail.",
+            "Les 9 % qui lui confient au moins 8 heures de tâches par semaine concentrent environ la moitié du temps gagné.",
+            "Là où presque tous l’utilisent, 66 % disent que l’employeur attend plus de production."
+          ],
+          "src": "Northeastern Global News",
+          "d": "8 décembre 2026",
+          "url": "https://news.northeastern.edu/2026/12/08/does-ai-save-time-at-work/"
+        },
+        {
+          "t": "Anthropic : avant un agent, vérifier qu’un simple programme ne suffit pas",
+          "m": 4,
+          "ideas": [
+            "Dans un guide tiré de ses missions, Anthropic demande d’abord si un outil existant, un modèle classique ou un simple programme ferait mieux le travail.",
+            "Erreur fréquente : construire un agent (une IA qui enchaîne seule plusieurs actions) pour un travail entièrement prévisible une fois les règles écrites.",
+            "Recommandations : critères de réussite écrits avant de construire, un seul décideur, un responsable nommé avant la mise en service."
+          ],
+          "src": "Anthropic",
+          "d": "7 décembre 2026",
+          "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents"
+        },
+        {
+          "t": "L’IA persuade mieux que les professionnels",
+          "m": 2,
+          "ideas": [
+            "L’institut britannique de sécurité de l’IA a passé en revue deux ans de recherches, plus de 80 000 participants.",
+            "Une conversation de dix minutes avec une IA a doublé la part de signataires d’une pétition.",
+            "Un levier pour la vente, et un risque : vos clients et salariés seront exposés à des messages très persuasifs."
+          ],
+          "src": "The Decoder",
+          "d": "8 décembre 2026",
+          "url": "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/"
+        },
+        {
+          "t": "Google : des visuels retouchables calque par calque",
+          "m": 4,
+          "ideas": [
+            "Le nouveau modèle d’image de Google découpe une image en 3 à 6 calques modifiables (fond, objets, texte).",
+            "Il arrive dans Docs, Slides et Drive, ainsi que dans Adobe et Figma.",
+            "Produire ses visuels en interne devient simple : l’enjeu devient d’avoir des idées et une ligne graphique."
+          ],
+          "src": "Google",
+          "d": "8 décembre 2026",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+        },
+        {
+          "t": "PANAME : un outil public pour tester les fuites de données personnelles",
+          "m": 1,
+          "ideas": [
+            "La CNIL, l’Inria, le PEReN et l’ANSSI publient un outil gratuit pour vérifier si un modèle d’IA a mémorisé des données personnelles.",
+            "Il a été testé par une trentaine d’industriels volontaires.",
+            "Utile si vous entraînez un modèle sur vos données clients, ou à exiger de vos prestataires."
+          ],
+          "src": "CNIL",
+          "d": "8 décembre 2026",
+          "url": "https://www.cnil.fr/fr/paname"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "label": "Mardi 8 décembre 2026",
+      "topics": [
+        {
+          "t": "Plus d’entreprises investissent dans l’IA, moins en voient les gains",
+          "m": 3,
+          "ideas": [
+            "Selon une enquête de S&P Global auprès de plus de 6 500 entreprises, environ 28 % ont investi dans l’IA en 2026.",
+            "Selon TNGlobal, la part nette de celles qui constatent des gains de productivité recule, de 57 % à 45 %.",
+            "Sans objectif clair ni mesure, la dépense monte et les gains restent invisibles."
+          ],
+          "src": "S&P Global",
+          "d": "1er décembre 2026",
+          "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/pmi-special-survey-on-ai"
+        },
+        {
+          "t": "Chez Emaar, l’IA relit tous les appels d’offres",
+          "m": 4,
+          "ideas": [
+            "Le fondateur d’Emaar (Burj Khalifa) confie à des agents d’IA (programmes qui enchaînent seuls des actions) des entretiens d’embauche et la relecture des appels d’offres.",
+            "Les agents repèrent les dépenses inutiles ; les ingénieurs vérifient sur site.",
+            "Ce qu’on ne contrôlait que par sondage peut désormais l’être en entier. Aucun chiffre de gain n’est publié."
+          ],
+          "src": "The Decoder",
+          "d": "7 décembre 2026",
+          "url": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/"
+        },
+        {
+          "t": "Un employeur sur cinq recrute moins de débutants",
+          "m": 3,
+          "ideas": [
+            "Selon une enquête Opinium pour Vertage (800 décideurs), 19 % des organisations ont réduit le recrutement de débutants depuis l’adoption de l’IA.",
+            "51 % des décideurs craignent une pénurie d’experts d’ici cinq à dix ans.",
+            "Les tâches confiées à l’IA étaient celles où les juniors apprenaient : il faut redessiner ce parcours."
+          ],
+          "src": "Forbes",
+          "d": "7 décembre 2026",
+          "url": "https://www.forbes.com/sites/sarahhernholm/2026/12/07/what-happens-when-ai-takes-over-entry-level-jobs/"
+        },
+        {
+          "t": "L’IA, c’est plus de travail et plus de stress, disent des salariés",
+          "m": 3,
+          "ideas": [
+            "Enquête TechEquity auprès de 373 salariés de la tech américaine, échantillon non aléatoire : 78 % disent que l’IA a accru leur stress.",
+            "71 % constatent des délais raccourcis, 59 % une charge alourdie.",
+            "Si le temps gagné sert seulement à serrer les délais, vous perdez vos équipes."
+          ],
+          "src": "The Register",
+          "d": "7 décembre 2026",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/07/tech-workers-say-ai-means-more-work-more-stress/5314817"
+        },
+        {
+          "t": "« AI washing » : l’IA, alibi commode des licenciements",
+          "m": 3,
+          "ideas": [
+            "Selon une enquête Resume.org auprès de 1 000 responsables RH, 59 % disent avoir exagéré le rôle de l’IA dans des licenciements.",
+            "Seuls 9 % jugent que l’IA peut remplacer des postes entiers.",
+            "Présenter une réorganisation comme « la faute de l’IA » abîme la confiance : mieux vaut dire les vraies raisons."
+          ],
+          "src": "The Decoder",
+          "d": "7 décembre 2026",
+          "url": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "label": "Lundi 7 décembre 2026",
+      "topics": [
+        {
+          "t": "HPE consomme un trimestre de budget IA en un mois",
+          "m": 3,
+          "ideas": [
+            "La division Hybrid Cloud de HPE (environ 5 000 personnes) a dépassé son budget IA du trimestre dès le premier mois.",
+            "Cause avancée : tout le monde utilise l’IA, sans coordination entre usages et modèles.",
+            "Réponses : orienter chaque demande vers le modèle le plus économique, suivre la dépense par équipe, compter le temps de vérification humaine."
+          ],
+          "src": "The Register",
+          "d": "4 décembre 2026",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/04/hpe-hybrid-cloud-biz-burns-through-quarterly-ai-budget-in-a-month/5314206"
+        },
+        {
+          "t": "Macron : « n’arrêtez pas d’embaucher des jeunes »",
+          "m": 3,
+          "ideas": [
+            "Au sommet Adopt AI, le Président a appelé à adopter l’IA très vite, sans cesser d’embaucher des jeunes.",
+            "Remplacer les juniors par l’IA serait selon lui une erreur : dans dix ans, ce sont eux les experts.",
+            "Selon la Banque de France et HEC, les CDI des 21-29 ans ont reculé de 28,3 % dans les métiers les plus exposés à l’IA."
+          ],
+          "src": "Élysée",
+          "d": "3 décembre 2026",
+          "url": "https://www.elysee.fr/emmanuel-macron/2026/12/03/sommet-adopt-ai"
+        },
+        {
+          "t": "Chiffrement : l’ANSSI fixe le cap à 2030",
+          "m": 1,
+          "ideas": [
+            "Pour l’ANSSI, les travaux d’IA publiés sur le chiffrement ne sont pas une menace immédiate.",
+            "Elle recommande de migrer les systèmes sensibles vers un chiffrement « post-quantique » (résistant aux futurs ordinateurs quantiques) d’ici fin 2030.",
+            "Demandez à votre prestataire informatique son plan de migration, et exigez-le dans vos achats."
+          ],
+          "src": "ANSSI",
+          "d": "4 décembre 2026",
+          "url": "https://cyber.gouv.fr/actualites/avis-de-lanssi-sur-avancees-permises-par-lia-et-leur-impact-sur-la-cryptographie/"
+        },
+        {
+          "t": "L’inspection du travail cible ses contrôles grâce à l’IA",
+          "m": 1,
+          "ideas": [
+            "En Albanie, un système soutenu par l’OIT choisit les entreprises à contrôler en croisant les registres.",
+            "Environ 63 % des inspections planifiées ont détecté du travail non déclaré ; l’analyse prend quelques heures au lieu de 10 à 15 jours.",
+            "Les administrations croisent leurs fichiers : la conformité sociale ne repose plus sur la chance."
+          ],
+          "src": "OIT",
+          "d": "4 décembre 2026",
+          "url": "https://www.ilo.org/resource/news/how-ai-and-data-mining-can-support-labour-inspectorates"
+        },
+        {
+          "t": "Détecteurs d’IA : même leur patron appelle à la prudence",
+          "m": 3,
+          "ideas": [
+            "Le PDG de Pangram reconnaît qu’on fait trop confiance à son détecteur de textes écrits par IA.",
+            "Sur des textes mi-humains mi-IA, seuls 65 % sont bien classés, selon son propre test.",
+            "Ne jugez pas un candidat ou un collaborateur sur un score de détecteur : fixez plutôt des règles d’usage."
+          ],
+          "src": "The Decoder",
+          "d": "6 décembre 2026",
+          "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "label": "Vendredi 4 décembre 2026",
+      "topics": [
+        {
+          "t": "L’IA invoquée pour plus d’un licenciement annoncé sur quatre aux États-Unis",
+          "m": 1,
+          "ideas": [
+            "Selon Challenger, Gray & Christmas, 28 % des 75 321 suppressions de postes annoncées en novembre sont attribuées à l’IA.",
+            "L’assurance et les biens de consommation l’invoquent désormais, pas seulement la tech.",
+            "Ce sont des intentions annoncées, pas des départs constatés."
+          ],
+          "src": "Emergent, d’après Challenger, Gray & Christmas",
+          "d": "3 décembre 2026",
+          "url": "https://emergent.sh/news/ai-blamed-28-us-november-layoffs-up-160-ytd"
+        },
+        {
+          "t": "SAP : l’IA change les postes, sans cap donné par les managers",
+          "m": 3,
+          "ideas": [
+            "Une étude de SAP auprès de 4 016 salariés et managers : 88 % disent que l’IA a changé leur poste.",
+            "La moitié de ces changements s’est faite sans consigne claire de la hiérarchie.",
+            "72 % des dirigeants pensent que la plupart des entreprises automatisent plus vite au lieu de transformer le travail."
+          ],
+          "src": "Fortune",
+          "d": "3 décembre 2026",
+          "url": "https://fortune.com/2026/12/03/sap-research-ai-push-without-clear-guidance-future-of-work-potential-layoffs-ceo-christian-klein/"
+        },
+        {
+          "t": "Mistral simule un crash automobile en quelques secondes",
+          "m": 2,
+          "ideas": [
+            "Le modèle Crashtral de Mistral prédit la déformation d’un véhicule en choc frontal en quelques secondes, contre jusqu’à 24 heures de calcul.",
+            "Stellantis le teste sur ses propres données ; les essais physiques restent la référence.",
+            "Quand tester une idée ne coûte presque plus rien, on peut comparer cent options au lieu de trois."
+          ],
+          "src": "Mistral AI",
+          "d": "3 décembre 2026",
+          "url": "https://mistral.ai/news/mistral-crash-dynamics/"
+        },
+        {
+          "t": "L’IA fragilise le chiffrement : les géants appellent à migrer",
+          "m": 1,
+          "ideas": [
+            "Les agences de cybersécurité américaines alertent sur de nouveaux risques de l’IA pour le chiffrement actuel, sans menace immédiate.",
+            "Amazon, Anthropic, Apple, Google, Microsoft, OpenAI et d’autres soutiennent une migration accélérée vers le chiffrement post-quantique.",
+            "Une question à poser dès maintenant à votre prestataire et à vos fournisseurs de cloud."
+          ],
+          "src": "The Decoder",
+          "d": "3 décembre 2026",
+          "url": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/"
+        },
+        {
+          "t": "Huit géants européens s’allient sur l’IA",
+          "m": 2,
+          "ideas": [
+            "Airbus, ASML, BMW, Mistral, SAP, Siemens, Ericsson et Nokia lancent des projets communs d’IA industrielle.",
+            "80 entreprises ont présenté une trentaine de projets pour plus de 3 milliards d’euros.",
+            "Pour un sous-traitant de ces filières, c’est le moment de se positionner."
+          ],
+          "src": "IO+",
+          "d": "3 décembre 2026",
+          "url": "https://ioplus.nl/en/posts/asml-airbus-and-siemens-launch-european-tech-coalition"
+        }
+      ]
+    },
+    {
       "date": "2026-12-03",
       "label": "Jeudi 3 décembre 2026",
       "topics": [
@@ -1660,43 +1990,43 @@
     }
   ],
   "semaine": {
-    "label": "du 26 novembre au 3 décembre 2026",
+    "label": "du 3 au 10 décembre 2026",
     "topics": [
       {
-        "t": "Black Friday : des assistants IA paient à la place du client",
+        "t": "L’IA bouleverse les emplois, pour un effet net presque nul",
         "m": 1,
         "ideas": [
-          "Selon des données de Stripe rapportées par The Decoder, les dépenses passées par des assistants IA ont presque doublé par rapport au vendredi précédent.",
-          "Un tiers des acheteurs utilisaient un assistant d’achat pour la première fois.",
-          "Stripe ne donne aucun montant absolu : le volume reste sans doute faible, mais il grandit vite."
+          "Selon le Forum économique mondial (plus de 1 500 employeurs, 55 pays), 217 millions d’emplois seraient créés et 128 millions détruits d’ici 2032.",
+          "L’IA pousse dans les deux sens, pour un effet net d’environ 0,4 million d’emplois.",
+          "Savoir travailler avec l’IA est la compétence la plus attendue et l’une des plus dures à recruter : il faut la former en interne."
         ],
-        "src": "The Decoder",
-        "d": "29 novembre 2026",
-        "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/"
+        "src": "Forum économique mondial",
+        "d": "3 décembre 2026",
+        "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2027"
       },
       {
-        "t": "France Travail : l’IA s’installe, la formation ne suit pas",
+        "t": "Plus d’entreprises investissent dans l’IA, moins en voient les gains",
         "m": 3,
         "ideas": [
-          "38 % des employeurs testent ou utilisent l’IA, selon une enquête auprès de plus de 16 000 établissements.",
-          "71 % des établissements de 200 salariés et plus, contre 33 % de ceux de moins de cinq salariés.",
-          "Seuls 22 % des employeurs utilisateurs ont formé leurs équipes, alors que 70 % attendent ces compétences à l’embauche."
+          "Selon une enquête de S&P Global auprès de plus de 6 500 entreprises, environ 28 % ont investi dans l’IA en 2026.",
+          "Selon TNGlobal, la part nette de celles qui constatent des gains de productivité recule, de 57 % à 45 %.",
+          "Sans objectif clair ni mesure, la dépense monte et les gains restent invisibles."
         ],
-        "src": "L’Informatique.org, d’après France Travail",
-        "d": "25 novembre 2026",
-        "url": "https://www.linformatique.org/france-travail-ia-entreprises-formation-recrutement/"
+        "src": "S&P Global",
+        "d": "1er décembre 2026",
+        "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/pmi-special-survey-on-ai"
       },
       {
-        "t": "Les jeunes sentent leurs compétences s’éroder avec l’IA",
+        "t": "HPE consomme un trimestre de budget IA en un mois",
         "m": 3,
         "ideas": [
-          "Anthropic a interrogé environ 2 000 utilisateurs payants de Claude, dont 624 à nouveau six mois plus tard.",
-          "25 % des 18-24 ans citent une compétence qui s’est dégradée, contre 7 % des 45 ans et plus.",
-          "Étude d’observation sur des volontaires : encadrer l’usage des jeunes recrues est une question de management."
+          "La division Hybrid Cloud de HPE (environ 5 000 personnes) a dépassé son budget IA du trimestre dès le premier mois.",
+          "Cause avancée : tout le monde utilise l’IA, sans coordination entre usages et modèles.",
+          "Réponses : orienter chaque demande vers le modèle le plus économique, suivre la dépense par équipe, compter le temps de vérification humaine."
         ],
-        "src": "Anthropic",
-        "d": "2 décembre 2026",
-        "url": "https://www.anthropic.com/research/wellbeing-ai-use"
+        "src": "The Register",
+        "d": "4 décembre 2026",
+        "url": "https://www.theregister.com/ai-and-ml/2026/12/04/hpe-hybrid-cloud-biz-burns-through-quarterly-ai-budget-in-a-month/5314206"
       }
     ]
   }

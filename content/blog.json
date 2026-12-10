@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "theme": "Enseignements de la veille",
+      "titre": "L’IA a une facture : elle se pilote usage par usage",
+      "statut": "publie",
+      "slug": "veille-2026-12-10-ia-facture-pilotee-usage",
+      "date": "2026-12-10",
+      "accroche": "Un budget IA consommé en un mois, des outils qui choisissent le modèle le moins cher : chaque usage a un coût, à piloter tâche par tâche.",
+      "auteur": "ia"
+    },
+    {
       "theme": "Décider et piloter l’IA",
       "titre": "Brancher l’IA ne suffit pas : la leçon de l’électricité",
       "statut": "publie",
