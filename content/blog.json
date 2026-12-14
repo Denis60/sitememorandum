@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "theme": "Décider et piloter l’IA",
+      "titre": "Les IA pensent en groupe, comme nous. C’est pour ça qu’elles ont besoin de nous",
+      "statut": "publie",
+      "slug": "ia-pensent-en-groupe-besoin-de-nous",
+      "date": "2026-12-14",
+      "accroche": "Des agents IA qui se lisent en continu se trompent ensemble. Les remèdes viennent du management : chercher seul, séparer qui produit de qui juge, communiquer par étapes. Et garder l’humain pour juger.",
+      "auteur": "denis"
+    },
+    {
       "theme": "Enseignements de la veille",
       "titre": "L’IA a une facture : elle se pilote usage par usage",
       "statut": "publie",
