@@ -14,16 +14,35 @@ export const metadata = {
   alternates: { canonical: '/' },
 };
 
+// Données structurées lues par les moteurs et les agents IA : qui, où, quelles offres, quels liens d'identité.
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'ProfessionalService',
-  name: 'Memorandum AI',
+  '@id': `${SITE.url}/#organisation`,
+  name: SITE.name,
   url: SITE.url,
   logo: `${SITE.url}/logo.png`,
+  image: `${SITE.url}/denis-oblin.jpg`,
+  description: 'Conseil et intégration de l’IA pour les dirigeants de PME et d’ETI : diagnostic offert, sprint pilote de 3 semaines sur un processus, puis déploiement. Basé à Cognac, interventions en Nouvelle-Aquitaine, Occitanie et à Paris.',
   email: SITE.email,
-  founder: { '@type': 'Person', name: 'Denis Oblin', jobTitle: 'Consultant en data et intelligence artificielle' },
-  address: { '@type': 'PostalAddress', addressLocality: 'Cognac', addressCountry: 'FR' },
+  priceRange: 'Diagnostic offert · sprint pilote à partir de 5 000 € HT',
+  knowsAbout: ['Intelligence artificielle générative', 'Apprentissage automatique', 'Automatisation des processus', 'Agents IA', 'Claude', 'n8n', 'Transformation numérique des PME', 'AI Act'],
+  founder: {
+    '@type': 'Person',
+    '@id': `${SITE.url}/#denis-oblin`,
+    name: 'Denis Oblin',
+    jobTitle: 'Consultant en data et intelligence artificielle',
+    url: `${SITE.url}/a-propos/`,
+    image: `${SITE.url}/denis-oblin.jpg`,
+    sameAs: [SITE.linkedin],
+    alumniOf: { '@type': 'CollegeOrUniversity', name: 'Télécom Paris' },
+    hasCredential: { '@type': 'EducationalOccupationalCredential', name: 'Mastère spécialisé en intelligence artificielle (Télécom Paris)' },
+    affiliation: { '@type': 'CollegeOrUniversity', name: 'Institut Polytechnique de Paris' },
+  },
+  sameAs: [SITE.linkedin],
+  address: { '@type': 'PostalAddress', addressLocality: SITE.city, addressCountry: 'FR' },
   areaServed: SITE.areas.map((name) => ({ '@type': 'City', name })),
+  potentialAction: { '@type': 'ReserveAction', name: 'Prendre rendez-vous', target: `${SITE.url}/contact/` },
 };
 
 export default function RootLayout({ children }) {

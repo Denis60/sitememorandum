@@ -14,6 +14,27 @@ const FAQ = [
   ['Existe-t-il des aides pour financer le projet ?', 'Le diagnostic est offert. Selon votre région et votre situation, des dispositifs publics peuvent financer une partie d’un projet de transformation numérique : nous vous orientons vers les interlocuteurs compétents.'],
 ];
 
+// Données structurées : les trois niveaux d'intervention et la FAQ, lisibles par les moteurs et les agents IA.
+const ORG = { '@id': 'https://memorandum-ai.com/#organisation' };
+const OFFRES_LD = [
+  {
+    '@context': 'https://schema.org', '@type': 'Service', name: 'Accompagnement à la transformation IA des PME', provider: ORG,
+    serviceType: 'Conseil et intégration en intelligence artificielle', areaServed: 'FR', url: 'https://memorandum-ai.com/offres/',
+    hasOfferCatalog: {
+      '@type': 'OfferCatalog', name: 'Trois niveaux d’intervention',
+      itemListElement: [
+        { '@type': 'Offer', name: 'Diagnostic de potentiel IA', description: 'Un agent IA dialogue avec la direction et les équipes, repère irritants, outils et données, et chiffre les gains possibles. Restitution orale et rapport détaillé. Durée : environ 1 semaine.', price: '0', priceCurrency: 'EUR', url: 'https://memorandum-ai.com/diagnostic-ia/' },
+        { '@type': 'Offer', name: 'Sprint pilote : un processus transformé', description: 'Un processus et un objectif mesurable ; prototype testé sur des dossiers réels ; formation par l’exemple ; bilan du temps gagné et des coûts complets. Durée : environ 3 semaines.', priceSpecification: { '@type': 'PriceSpecification', minPrice: 5000, priceCurrency: 'EUR', valueAddedTaxIncluded: false }, url: 'https://memorandum-ai.com/offres/' },
+        { '@type': 'Offer', name: 'Déploiement : l’IA dans plusieurs services', description: 'Extension à d’autres processus, connexion des assistants aux outils existants, accompagnement jusqu’à l’autonomie. Durée : 1 à 3 mois. Sur devis.', url: 'https://memorandum-ai.com/offres/' },
+      ],
+    },
+  },
+  {
+    '@context': 'https://schema.org', '@type': 'FAQPage',
+    mainEntity: FAQ.map(([q, r]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: r } })),
+  },
+];
+
 export default function Offres() {
   const seen = new Set();
   return (
@@ -43,6 +64,7 @@ export default function Offres() {
           <div className="btns"><Link className="btn primary" href="/diagnostic-ia/">Commencer par le diagnostic</Link><Link className="btn outline" href="/references/">Voir des missions réalisées</Link></div>
         </div>
       </section>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(OFFRES_LD) }} />
     </>
   );
 }
