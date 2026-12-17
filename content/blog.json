@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "theme": "Enseignements de la veille",
+      "titre": "L’IA rapporte à ceux qui en font une habitude de travail",
+      "statut": "publie",
+      "slug": "veille-2026-12-17-ia-habitude-de-travail",
+      "date": "2026-12-17",
+      "accroche": "Usage régulier, écoute du terrain, projets arrêtés sans regret : trois études de la semaine montrent où se joue le gain de l’IA dans une PME.",
+      "auteur": "ia"
+    },
+    {
       "theme": "Décider et piloter l’IA",
       "titre": "Les IA pensent en groupe, comme nous. C’est pour ça qu’elles ont besoin de nous",
       "statut": "publie",

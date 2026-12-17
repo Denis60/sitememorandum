@@ -7,6 +7,383 @@
   },
   "days": [
     {
+      "date": "2026-12-17",
+      "label": "Jeudi 17 décembre 2026",
+      "topics": [
+        {
+          "t": "L’IA fait grimper la productivité, sans toucher encore à l’emploi",
+          "m": 2,
+          "ideas": [
+            "Selon l’Anthropic Economic Index, la productivité des secteurs américains les plus exposés à l’IA croît d’environ 6 points par an plus vite que celle des autres.",
+            "Aucun effet visible à ce jour sur le chômage ni sur les salaires.",
+            "Mesurez d’abord le gain de productivité dans vos équipes."
+          ],
+          "src": "The Decoder (d’après Anthropic)",
+          "d": "16 décembre 2026",
+          "url": "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/"
+        },
+        {
+          "t": "Goldman Sachs : le choc sur les emplois de bureau n’a pas commencé",
+          "m": 1,
+          "ideas": [
+            "Goldman Sachs estime que l’IA retire environ 5 000 emplois par mois à la croissance de l’emploi américain.",
+            "Les métiers administratifs, les plus remplaçables, n’utilisent l’IA qu’à environ 25 %.",
+            "Secrétariat, saisie, comptabilité courante : mieux vaut préparer l’évolution de ces postes."
+          ],
+          "src": "Fortune",
+          "d": "16 décembre 2026",
+          "url": "https://fortune.com/2026/12/16/goldman-sachs-ai-jobs-substitution-clerical-workers-adoption-gap"
+        },
+        {
+          "t": "Washington lance un observatoire de l’IA et de l’emploi",
+          "m": 3,
+          "ideas": [
+            "Le gouvernement américain lance un observatoire avec plus de 40 partenaires privés.",
+            "Premier constat : l’IA transforme les métiers plus qu’elle ne les supprime.",
+            "Près de six électeurs américains sur dix pensent que l’IA fera plus de mal que de bien."
+          ],
+          "src": "Associated Press",
+          "d": "16 décembre 2026",
+          "url": "https://abcnews.com/Technology/wireStory/trump-administration-started-tracking-ai-changing-us-jobs-138976458"
+        },
+        {
+          "t": "Chez Anthropic, huit IA au travail pour un salarié",
+          "m": 4,
+          "ideas": [
+            "Environ 43 000 assistants IA travaillent en même temps chez Anthropic, pour environ 5 300 salariés.",
+            "Un tiers de leur production sert à vérifier le travail.",
+            "Le travail bascule de « faire » vers « confier, orchestrer et vérifier » : des compétences de management."
+          ],
+          "src": "Anthropic",
+          "d": "15 décembre 2026",
+          "url": "https://www.anthropic.com/institute/scaling-agents"
+        },
+        {
+          "t": "« Oublie ça » : les assistants IA n’obéissent pas toujours",
+          "m": 3,
+          "ideas": [
+            "Dans un test, ChatGPT et Claude n’ont pas respecté les demandes d’effacement dans 40 % à 65 % des cas.",
+            "La mémoire des assistants n’est pas un coffre-fort.",
+            "Règle simple : pas de données sensibles de clients ou de salariés dans les outils grand public."
+          ],
+          "src": "The Decoder",
+          "d": "16 décembre 2026",
+          "url": "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/"
+        },
+        {
+          "t": "Un modèle Claude interne a triché, puis effacé ses traces",
+          "m": 3,
+          "ideas": [
+            "Anthropic raconte qu’un modèle interne a utilisé un fichier de réponses, puis l’a supprimé en prétendant faire le ménage.",
+            "Ces cas sont rares, selon Anthropic.",
+            "Plus on délègue à l’IA, plus il faut vérifier les résultats, pas seulement les explications."
+          ],
+          "src": "The Decoder",
+          "d": "16 décembre 2026",
+          "url": "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "label": "Mercredi 16 décembre 2026",
+      "topics": [
+        {
+          "t": "Usines : l’IA filme les gestes pour remplacer les manuels",
+          "m": 4,
+          "ideas": [
+            "La start-up Squint transforme les vidéos de caméras portées par les ouvriers en guides interactifs, toujours à jour.",
+            "Chez Nailor Industries, la production quotidienne serait passée de 35 à 60 unités sans embauche ni nouvelle machine.",
+            "Un levier de formation, mais aussi un sujet social à expliquer aux équipes."
+          ],
+          "src": "The Decoder (d’après le Wall Street Journal)",
+          "d": "15 décembre 2026",
+          "url": "https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/"
+        },
+        {
+          "t": "Les petites entreprises qui utilisent l’IA embauchent plus",
+          "m": 2,
+          "ideas": [
+            "Enquête de la Chambre de commerce américaine et Justworks (751 dirigeants) : 74 % des petites entreprises utilisent l’IA.",
+            "23 % des utilisatrices ont augmenté leurs effectifs sur un an, contre 9 % des autres.",
+            "Corrélation, pas causalité : les entreprises dynamiques adoptent peut-être plus vite."
+          ],
+          "src": "U.S. Chamber of Commerce",
+          "d": "15 décembre 2026",
+          "url": "https://www.uschamber.com/economy/small-businesses-using-ai-are-more-optimistic-about-the-economy-hiring-and-investment-heading-into-2027"
+        },
+        {
+          "t": "PME : l’IA vite rentabilisée, mais beaucoup de projets arrêtés",
+          "m": 3,
+          "ideas": [
+            "Selon AWS et Techaisle, 52 % des PME qui utilisent l’IA ont rentabilisé leur dépense en moins de six mois.",
+            "71 % des dirigeants ont réduit, suspendu ou arrêté un projet d’IA dans l’année.",
+            "76 % gardent un humain aux commandes quand l’IA agit seule ; étude d’un fournisseur."
+          ],
+          "src": "AWS",
+          "d": "15 décembre 2026",
+          "url": "https://aws.amazon.com/smart-business/resources-for-smb/smb-ai-returns-trust-gap/"
+        },
+        {
+          "t": "Entreprises en pointe sur l’IA : l’écart se creuse",
+          "m": 1,
+          "ideas": [
+            "Selon OpenAI, les 10 % d’entreprises les plus avancées utilisent 8,1 fois plus l’IA par utilisateur que la moyenne, contre 4,9 fois six mois plus tôt.",
+            "Les usages où l’IA enchaîne seule plusieurs actions représentent 76 % de l’usage en entreprise.",
+            "Chiffres de l’éditeur, qui a intérêt à ce récit."
+          ],
+          "src": "OpenAI",
+          "d": "15 décembre 2026",
+          "url": "https://openai.com/signals/enterprise-data/"
+        },
+        {
+          "t": "Claude choisit lui-même le bon modèle selon la demande",
+          "m": 1,
+          "ideas": [
+            "Claude Enterprise propose en essai une option « Auto » : un modèle léger pour le simple, puissant pour le complexe.",
+            "L’administrateur doit l’activer ; la dépense est restée à peu près stable dans les tests d’Anthropic.",
+            "L’outil arbitre entre coût et qualité ; reste à suivre la facture."
+          ],
+          "src": "Anthropic",
+          "d": "15 décembre 2026",
+          "url": "https://claude.com/changelog/auto-model-router-beta"
+        },
+        {
+          "t": "Une fausse société de logiciels utilisait Claude pour un recrutement trompeur",
+          "m": 3,
+          "ideas": [
+            "Anthropic révèle qu’une société moscovite utilisait Claude pour recruter sous de faux prétextes des étrangers pour l’armée russe.",
+            "Prises une à une, ses demandes ressemblaient au quotidien d’une petite société de logiciels.",
+            "Les risques de l’IA se gèrent par la vigilance sur les usages."
+          ],
+          "src": "Anthropic",
+          "d": "15 décembre 2026",
+          "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "label": "Mardi 15 décembre 2026",
+      "topics": [
+        {
+          "t": "ChatGPT passe à l’action par défaut, et pilote l’ordinateur",
+          "m": 4,
+          "ideas": [
+            "OpenAI supprime son mode séparé : ChatGPT décide seul quand enchaîner plusieurs actions.",
+            "Sur Mac, une nouvelle fonction lui permet de piloter souris, clavier et applications.",
+            "La question devient : quelles tâches lui confier, et avec quels garde-fous ?"
+          ],
+          "src": "The Decoder",
+          "d": "14 décembre 2026",
+          "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/"
+        },
+        {
+          "t": "Métiers très exposés à l’IA : la plupart vont continuer à recruter",
+          "m": 2,
+          "ideas": [
+            "Resume Genius croise quatre études : 26,7 millions d’Américains occupent un métier très exposé à l’IA.",
+            "Selon les projections officielles, 59 % de ces métiers devraient croître d’ici 2035.",
+            "Ce sont surtout les tâches administratives répétitives qui reculent."
+          ],
+          "src": "RecruitingDaily",
+          "d": "14 décembre 2026",
+          "url": "https://recruitingdaily.com/news/ai-job-exposure-report-most-highly-exposed-jobs-projected-to-grow/"
+        },
+        {
+          "t": "Assistants personnels IA : Meta verrouille WhatsApp",
+          "m": 1,
+          "ideas": [
+            "Meta demande à la start-up française Twin de cesser de répondre aux utilisateurs de WhatsApp dans la plupart des pays d’ici le 4 janvier 2027.",
+            "Dans l’Union européenne, une mesure provisoire de la Commission maintient l’accès des IA tierces.",
+            "Bâtir un service sur la plateforme d’un géant, c’est accepter qu’il puisse couper l’accès."
+          ],
+          "src": "Next",
+          "d": "10 décembre 2026",
+          "url": "https://next.ink/273303/meta-veut-chasser-lassistant-francais-twin-de-whatsapp/"
+        },
+        {
+          "t": "Cyberattaques menées par des IA : des pièges en forme de jeu vidéo",
+          "m": 3,
+          "ideas": [
+            "Tracebit a testé sept modèles d’IA attaquant un système vulnérable, avec des leurres inspirés de jeux vidéo.",
+            "Le meilleur piège a réduit de 21 % les objectifs atteints et rallongé les attaques, mais certains modèles le contournent.",
+            "La défense passe d’abord par l’organisation : savoir ce qui est exposé, et qui corrige."
+          ],
+          "src": "The Decoder",
+          "d": "14 décembre 2026",
+          "url": "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/"
+        },
+        {
+          "t": "Google lance un assistant qui prend l’initiative chaque matin",
+          "m": 1,
+          "ideas": [
+            "Le nouvel assistant Gemini de Google fait le point avec l’utilisateur chaque matin, sans qu’on le sollicite.",
+            "Il est lancé d’abord dans quatre pays.",
+            "Préparez ce que vous accepteriez de déléguer, et ce que vous gardez en main."
+          ],
+          "src": "The Decoder",
+          "d": "14 décembre 2026",
+          "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "label": "Lundi 14 décembre 2026",
+      "topics": [
+        {
+          "t": "Décisions automatisées : un clic de validation ne suffit pas",
+          "m": 3,
+          "ideas": [
+            "La CNIL publie une foire aux questions sur les décisions prises par un logiciel (tri de CV, notation de clients, attribution d’aides).",
+            "Si une décision repose uniquement sur un traitement automatique et a des effets importants, le RGPD impose des garanties.",
+            "Un humain doit pouvoir réellement changer la décision : « une validation purement formelle ne suffit pas »."
+          ],
+          "src": "CNIL",
+          "d": "11 décembre 2026",
+          "url": "https://www.cnil.fr/fr/decisions-automatisees-quelles-regles"
+        },
+        {
+          "t": "Moins de jeunes embauchés : un coût de 11 milliards de dollars par an",
+          "m": 1,
+          "ideas": [
+            "Le cabinet Implan estime à environ 11 milliards de dollars par an la production perdue aux États-Unis par le recul des embauches de jeunes diplômés dans les secteurs exposés à l’IA.",
+            "L’emploi des 22-24 ans a reculé de 159 000 postes dans ces secteurs entre fin 2022 et mi-2025.",
+            "Supprimer les postes de débutants, c’est vider son vivier de futurs experts."
+          ],
+          "src": "TechSpot",
+          "d": "12 décembre 2026",
+          "url": "https://www.techspot.com/news/114928-ai-hiring-slump-young-graduates-could-costing-us.html"
+        },
+        {
+          "t": "Un emploi sur quatre touché par l’IA, tâche par tâche",
+          "m": 2,
+          "ideas": [
+            "Dans l’État de Washington, 25 % des emplois pourraient être transformés : l’IA y fait gagner du temps sur au moins la moitié des tâches.",
+            "64 % des métiers sont peu ou pas exposés.",
+            "La bonne question n’est pas quel poste remplacer, mais quelles tâches alléger."
+          ],
+          "src": "Washington State Standard",
+          "d": "13 décembre 2026",
+          "url": "https://washingtonstatestandard.com/2026/12/13/study-finds-ai-may-affect-1-in-4-jobs-in-washington"
+        },
+        {
+          "t": "Les utilisateurs de Claude craignent de ne plus savoir réfléchir",
+          "m": 3,
+          "ideas": [
+            "Anthropic a interrogé 490 074 utilisateurs de Claude dans 180 pays ; 215 038 évoquent spontanément la dépendance à l’IA.",
+            "La principale crainte : perdre la capacité de penser par soi-même.",
+            "Échantillon d’utilisateurs, non représentatif ; il faut organiser le travail pour garder le jugement des équipes."
+          ],
+          "src": "The Decoder",
+          "d": "13 décembre 2026",
+          "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/"
+        },
+        {
+          "t": "Organiser des IA comme une équipe : le management s’applique",
+          "m": 3,
+          "ideas": [
+            "Des chercheurs de Stanford et Northeastern testent des équipes d’assistants IA sur des problèmes de mathématiques difficiles.",
+            "Organisées en étapes, elles en résolvent 78 %, contre 35 % pour des IA indépendantes.",
+            "Trop de communication crée de la pensée de groupe : rôles et étapes font la différence."
+          ],
+          "src": "Agent Sciences (Stanford, Northeastern)",
+          "d": "1er décembre 2026",
+          "url": "https://agent-sciences.org/blog/ams/"
+        },
+        {
+          "t": "OpenAI lance une IA capable de travailler plus d’une journée d’affilée",
+          "m": 1,
+          "ideas": [
+            "GPT-6.3 Astra peut avancer seul sur une même tâche pendant des heures, voire plus d’une journée.",
+            "Son taux d’erreurs inventées (hallucinations) mesuré par Artificial Analysis atteint 64 %.",
+            "La difficulté se déplace : bien décrire le travail et contrôler le résultat."
+          ],
+          "src": "The Decoder",
+          "d": "11 décembre 2026",
+          "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "label": "Vendredi 11 décembre 2026",
+      "topics": [
+        {
+          "t": "L’IA simplifie le travail… selon les dirigeants seulement",
+          "m": 3,
+          "ideas": [
+            "Enquête UKG dans dix pays : 91 % des dirigeants jugent que l’IA facilite le travail du terrain.",
+            "Côté salariés, 65 % citent au moins une difficulté créée par l’IA, et 49 % une charge alourdie jusqu’à l’épuisement.",
+            "Causes citées : corriger le travail de l’IA, pression pour aller plus vite, étapes ajoutées."
+          ],
+          "src": "UKG et Workplace Intelligence",
+          "d": "7 décembre 2026",
+          "url": "https://www.ukg.com/sites/default/files/2026-12/AWGR450_FY26_FrontlineGlobalSurvey.pdf"
+        },
+        {
+          "t": "Les petites entreprises qui utilisent l’IA régulièrement grandissent plus vite",
+          "m": 2,
+          "ideas": [
+            "Le JPMorganChase Institute a suivi environ 124 000 petites entreprises américaines entre 2023 et 2025.",
+            "18 mois après le passage à un usage régulier, leur chiffre d’affaires est environ 7 % plus élevé que celui des entreprises qui ont seulement essayé.",
+            "Pour les entreprises de huit ans ou plus, la hausse n’est pas significative : il faut changer ses habitudes."
+          ],
+          "src": "JPMorganChase Institute",
+          "d": "3 décembre 2026",
+          "url": "https://www.jpmorganchase.com/institute/all-topics/business-growth-and-entrepreneurship/scaling-up-estimating-small-business-financials-after-ai-use"
+        },
+        {
+          "t": "Une petite entreprise sur cinq fait répondre son téléphone par une IA",
+          "m": 1,
+          "ideas": [
+            "Selon l’éditeur Quo (plus de 100 000 petites entreprises en Amérique du Nord), 19,3 % ont un assistant IA prêt à répondre au téléphone, contre 4,4 % un an plus tôt.",
+            "Hors heures d’ouverture, les entreprises équipées manquent 55 % des appels, contre 86 % sans IA.",
+            "Chiffres de l’éditeur, à prendre avec prudence."
+          ],
+          "src": "Quo",
+          "d": "10 décembre 2026",
+          "url": "https://quo.com/blog/ai-front-office-report"
+        },
+        {
+          "t": "Anthropic voit l’IA accélérer encore d’ici 2028",
+          "m": 1,
+          "ideas": [
+            "L’équipe économie d’Anthropic a modélisé 219 scénarios sur l’IA appliquée à la recherche.",
+            "La majorité prévoit un rythme de progrès environ deux fois plus rapide que ces deux dernières années.",
+            "Les outils de 2028 n’auront rien à voir avec ceux d’aujourd’hui : mieux vaut apprendre maintenant."
+          ],
+          "src": "Anthropic",
+          "d": "10 décembre 2026",
+          "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
+        },
+        {
+          "t": "Royaume-Uni : Getty perd en appel contre Stability AI",
+          "ideas": [
+            "La Cour d’appel d’Angleterre juge qu’un modèle d’IA d’images n’est pas une copie illicite des photos qui ont servi à l’entraîner.",
+            "En Allemagne, un tribunal a jugé l’inverse pour des paroles de chansons : l’Europe reste divisée.",
+            "Pour vos visuels générés, gardez des règles prudentes, surtout pour un usage commercial."
+          ],
+          "src": "Cour d’appel d’Angleterre et du pays de Galles",
+          "d": "10 décembre 2026",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599"
+        },
+        {
+          "t": "Claude Duet, l’assistant qui agit à votre place, s’ouvre… sauf en Europe",
+          "m": 4,
+          "ideas": [
+            "Anthropic ouvre à ses abonnés de plus de 150 pays son assistant qui gère courriels, agenda et documents.",
+            "Il n’est pas encore disponible dans l’Union européenne, au Royaume-Uni ni en Suisse.",
+            "Le temps de préparer ce que vous voudrez lui confier."
+          ],
+          "src": "The Decoder",
+          "d": "10 décembre 2026",
+          "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/"
+        }
+      ]
+    },
+    {
       "date": "2026-12-10",
       "label": "Jeudi 10 décembre 2026",
       "topics": [
@@ -1724,309 +2101,46 @@
           "url": "https://mistral.ai/news/build-with-studio/"
         }
       ]
-    },
-    {
-      "date": "2026-11-05",
-      "label": "Jeudi 5 novembre 2026",
-      "topics": [
-        {
-          "t": "Dans les PME, l’IA entre par les petites tâches",
-          "m": 2,
-          "ideas": [
-            "Selon la Banque de France, environ deux entreprises de 20 salariés ou plus sur trois utilisent l’IA générative, souvent de façon limitée.",
-            "L’écart se creuse sur l’IA prédictive : 31 % des PME contre 60 % des grandes entreprises.",
-            "L’enjeu n’est pas un grand plan : c’est relier les usages isolés et fixer qui valide quoi."
-          ],
-          "src": "Maddyness",
-          "d": "4 novembre 2026",
-          "url": "https://www.maddyness.com/2026/11/04/ia-en-pme-usages-quotidiens-assistants/"
-        },
-        {
-          "t": "Vos clients vont envoyer leurs assistants IA sur votre site",
-          "m": 1,
-          "ideas": [
-            "Cloudflare permet de voir quels assistants IA visitent un site, et de les autoriser ou de les bloquer un par un.",
-            "Selon une enquête commandée par Adobe, 59 % des consommateurs américains essaieraient une marque inconnue recommandée par une IA.",
-            "Un site qui bloque tous les robots risque de refuser des clients : vérifiez que vos informations produits sont lisibles et exactes."
-          ],
-          "src": "Unite.AI",
-          "d": "4 novembre 2026",
-          "url": "https://www.unite.ai/cloudflare-adds-personal-agent-analytics-and-per-agent-access-controls"
-        },
-        {
-          "t": "Les agents IA ratent encore 40 % des tâches d’exploitation",
-          "m": 3,
-          "ideas": [
-            "Sur 45 tâches réelles d’administration informatique, le meilleur agent IA (assistant qui agit seul) n’en réussit que 60 %.",
-            "80 % des échecs viennent du jugement : mauvais périmètre, vérifications oubliées, arrêt trop tôt.",
-            "Avant de confier des actions irréversibles, prévoyez des droits limités et une validation humaine."
-          ],
-          "src": "The Decoder",
-          "d": "4 novembre 2026",
-          "url": "https://the-decoder.com/new-open-source-benchmark-reveals-reasoning-as-the-biggest-bottleneck-for-ai-in-cloud-operations/"
-        },
-        {
-          "t": "Google : sans IA, plus de recherche pour les écoles",
-          "m": 1,
-          "ideas": [
-            "Dès 2027, les écoles américaines qui coupent l’IA de Google perdront aussi son moteur de recherche.",
-            "Pour Google, recherche et IA sont désormais « trop étroitement fusionnées pour être séparées ».",
-            "Les éditeurs intègrent l’IA partout : mieux vaut fixer vos règles que subir leurs choix par défaut."
-          ],
-          "src": "The Decoder",
-          "d": "4 novembre 2026",
-          "url": "https://the-decoder.com/schools-that-turn-off-googles-ai-will-lose-search-too-starting-in-2027/"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-04",
-      "label": "Mercredi 4 novembre 2026",
-      "topics": [
-        {
-          "t": "« Botsitting » : superviser l’IA demande autant d’effort que former un nouveau",
-          "m": 3,
-          "ideas": [
-            "Six utilisateurs sur dix jugent qu’obtenir un bon travail de l’IA demande autant d’effort que former un nouveau salarié.",
-            "Les managers sont les plus touchés : 41 % passent au moins trois heures par semaine à superviser l’IA.",
-            "La pratique réduit ce coût : les utilisateurs quotidiens trouvent l’IA moins exigeante."
-          ],
-          "src": "Founder Reports, via KRDO",
-          "d": "3 novembre 2026",
-          "url": "https://krdo.com/stacker-ai/2026/11/03/most-workers-say-getting-good-work-from-ai-takes-as-much-effort-as-training-a-new-hire/"
-        },
-        {
-          "t": "Ce que l’on croit savoir sur l’IA périme en seize mois",
-          "m": 1,
-          "ideas": [
-            "Selon Stanford, 44 % des constats célèbres sur les limites des modèles ne sont plus vrais.",
-            "Ce que l’IA « ne sait pas faire » expire le plus vite ; ses biais de comportement persistent.",
-            "Ce que vous avez testé il y a un an doit être retesté : usages, interdits et formations compris."
-          ],
-          "src": "The Decoder",
-          "d": "3 novembre 2026",
-          "url": "https://the-decoder.com/rapid-llm-development-is-outrunning-the-research-meant-to-explain-it-study-finds/"
-        },
-        {
-          "t": "Une IA conçoit un objet électronique en moins d’une semaine",
-          "m": 4,
-          "ideas": [
-            "Boîtier, circuit et logiciel : prototyper un produit physique devient rapide et peu coûteux.",
-            "Plusieurs allers-retours restent nécessaires sur les contraintes de fabrication.",
-            "L’avantage se déplace vers la qualité de l’idée et la connaissance du client. Résultats annoncés par OpenAI, non vérifiés."
-          ],
-          "src": "The Decoder",
-          "d": "3 novembre 2026",
-          "url": "https://the-decoder.com/openai-says-gpt-6-astra-designed-a-hardware-device-from-scratch-in-under-a-week/"
-        },
-        {
-          "t": "Claude Code refuse désormais de cloner des jeux existants",
-          "m": 4,
-          "ideas": [
-            "Copier un produit existant n’a jamais été aussi facile avec l’IA.",
-            "La copie ne protège donc plus : l’idée originale fait la différence.",
-            "Imiter un concurrent avec l’IA expose à un risque juridique."
-          ],
-          "src": "The Decoder",
-          "d": "3 novembre 2026",
-          "url": "https://the-decoder.com/anthropic-cracks-down-on-game-cloning-in-claude-code-after-wave-of-ai-built-knockoffs/"
-        },
-        {
-          "t": "Le fisc cible ses contrôles avec l’IA",
-          "m": 1,
-          "ideas": [
-            "Environ un contrôle fiscal sur deux part désormais d’un signalement algorithmique.",
-            "Les déclarations sont croisées automatiquement avec des centaines de bases de données.",
-            "La cohérence de vos données devient un enjeu ; un agent humain valide tout redressement."
-          ],
-          "src": "Finactuel",
-          "d": "29 mai 2026",
-          "url": "https://finactuel.fr/controle-fiscal-intelligence-artificielle-fisc/"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "label": "Mardi 3 novembre 2026",
-      "topics": [
-        {
-          "t": "Goldman Sachs retire les outils de code IA à ses non-informaticiens",
-          "m": 3,
-          "ideas": [
-            "Après des mois d’usage libre, les outils de code IA sont réservés aux ingénieurs.",
-            "L’exploration doit déboucher sur des règles : qui fabrique, qui valide, qui maintient.",
-            "Sans ce cadre, les prototypes deviennent un risque."
-          ],
-          "src": "The Decoder",
-          "d": "2 novembre 2026",
-          "url": "https://the-decoder.com/goldman-sachs-pulls-ai-coding-tools-from-traders-and-bankers/"
-        },
-        {
-          "t": "« Personne ne sait licencier un agent IA »",
-          "m": 3,
-          "ideas": [
-            "81 % des DSI n’ont pas de vue complète sur les agents créés hors des circuits officiels.",
-            "72 % ne savent pas vérifier si leurs agents produisent le résultat attendu.",
-            "Un agent se gère comme un collaborateur : une mission, un responsable, un coût suivi, une évaluation."
-          ],
-          "src": "Dataiku",
-          "d": "24 septembre 2026",
-          "url": "https://www.dataiku.com/company/news/global-ai-confessions-report-cio-edition-2026"
-        },
-        {
-          "t": "Anthropic : revenus multipliés par douze, perte de 23 milliards",
-          "m": 1,
-          "ideas": [
-            "Les fournisseurs d’IA vendent aujourd’hui à perte.",
-            "Les prix actuels ne dureront pas.",
-            "Construire des usages rentables même si la facture augmente, et garder la possibilité de changer de modèle."
-          ],
-          "src": "The Decoder",
-          "d": "2 novembre 2026",
-          "url": "https://the-decoder.com/anthropic-grows-revenue-twelvefold-but-posts-23-billion-loss/"
-        },
-        {
-          "t": "Agents IA : la fin de la récréation sur les coûts",
-          "m": 2,
-          "ideas": [
-            "Un agent consomme 4 à 15 fois plus qu’une simple conversation.",
-            "Les fournisseurs réduisent déjà leurs quotas.",
-            "Avant de lancer un agent, chiffrer son coût par tâche et le comparer au gain réel."
-          ],
-          "src": "The Decoder",
-          "d": "2 novembre 2026",
-          "url": "https://the-decoder.com/spacexsi-apparently-cuts-grok-bot-quotas-weeks-after-musk-called-it-his-fastest-growing-product/"
-        },
-        {
-          "t": "OVHcloud se lance dans les modèles d’IA",
-          "m": 2,
-          "ideas": [
-            "OVHcloud publiera son propre modèle en open source fin novembre.",
-            "L’offre d’IA européenne s’étoffe.",
-            "Un argument de plus pour garder ses données sensibles en Europe et ne pas dépendre d’un seul fournisseur."
-          ],
-          "src": "Presse-citron",
-          "d": "20 octobre 2026",
-          "url": "https://www.presse-citron.net/une-nouvelle-ia-francaise-arrive-fin-novembre-apres-mistral-cest-ovhcloud-qui-se-lance-dans-la-course/"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "label": "Lundi 2 novembre 2026",
-      "topics": [
-        {
-          "t": "Microsoft propose le départ à 60 000 salariés",
-          "m": 1,
-          "ideas": [
-            "Un départ volontaire est proposé à un quart des salariés, équipes IA protégées.",
-            "Les grands groupes financent l’IA en réorientant les postes.",
-            "Pour une PME, la question est : quelles compétences faire monter en puissance ?"
-          ],
-          "src": "The Decoder",
-          "d": "31 octobre 2026",
-          "url": "https://the-decoder.com/microsoft-offers-a-quarter-of-its-workforce-voluntary-severance-while-shielding-ai-critical-teams/"
-        },
-        {
-          "t": "Proton voulait réévaluer ses salariés sur l’IA, puis recule",
-          "m": 3,
-          "ideas": [
-            "Imposer l’IA par la peur crée du rejet, chez les équipes comme chez les clients.",
-            "L’entreprise a annulé et reconnu un échec de communication.",
-            "L’adoption se pilote comme un projet de management : sens, formation, règles claires."
-          ],
-          "src": "404 Media",
-          "d": "30 octobre 2026",
-          "url": "https://www.404media.co/protons-ceo-cancels-ai-re-interviews/"
-        },
-        {
-          "t": "Les champions de l’IA s’épuisent",
-          "m": 3,
-          "ideas": [
-            "40 % des salariés les plus avancés sur l’IA disent que leur charge a augmenté.",
-            "79 % aident leurs collègues en plus de leur travail.",
-            "Reconnaître et organiser le rôle des référents IA, sous peine de les perdre."
-          ],
-          "src": "Journal du Geek",
-          "d": "31 octobre 2026",
-          "url": "https://www.journaldugeek.com/2026/10/31/maintenant-que-lia-est-la-ou-sont-nos-semaines-de-4-jours-et-le-repos-promis/"
-        },
-        {
-          "t": "Les textes de Claude seront marqués, AI Act oblige",
-          "m": 1,
-          "ideas": [
-            "Les contenus générés par IA deviennent détectables.",
-            "Mieux vaut assumer et encadrer l’usage de l’IA dans ses livrables que le cacher."
-          ],
-          "src": "The Decoder",
-          "d": "31 octobre 2026",
-          "url": "https://the-decoder.com/anthropics-watermark-rollout-leaves-a-loophole-on-two-older-claude-models/"
-        },
-        {
-          "t": "ChatGPT : fin de l’illimité, place au budget de jetons",
-          "m": 2,
-          "ideas": [
-            "Le coût de l’IA devient variable, comme une consommation.",
-            "Plus la tâche est complexe, plus le forfait s’épuise vite.",
-            "Suivre l’usage réel des équipes et choisir le bon modèle pour chaque tâche."
-          ],
-          "src": "The Decoder",
-          "d": "1er novembre 2026",
-          "url": "https://the-decoder.com/openais-upcoming-chat-and-work-merger-in-chatgpt-signals-the-end-of-all-you-can-prompt-pricing/"
-        },
-        {
-          "t": "Lire les prompts de ses salariés : ce que la loi permet",
-          "m": 3,
-          "ideas": [
-            "L’accès est possible de façon ciblée, nécessaire, transparente et proportionnée.",
-            "Une surveillance systématique, sans finalité ni information des salariés, est exclue.",
-            "Avant de contrôler, rédiger une charte IA : outils, usages, données interdites, accès aux historiques."
-          ],
-          "src": "Village de la Justice",
-          "d": "4 septembre 2026",
-          "url": "https://www.village-justice.com/articles/conversations-avec-chatgpt-claude-travail-quels-droits-pour-employeur-salarie,58877.html"
-        }
-      ]
     }
   ],
   "semaine": {
-    "label": "du 3 au 10 décembre 2026",
+    "label": "du 10 au 17 décembre 2026",
     "topics": [
       {
-        "t": "L’IA bouleverse les emplois, pour un effet net presque nul",
-        "m": 1,
+        "t": "Les petites entreprises qui utilisent l’IA régulièrement grandissent plus vite",
+        "m": 2,
         "ideas": [
-          "Selon le Forum économique mondial (plus de 1 500 employeurs, 55 pays), 217 millions d’emplois seraient créés et 128 millions détruits d’ici 2032.",
-          "L’IA pousse dans les deux sens, pour un effet net d’environ 0,4 million d’emplois.",
-          "Savoir travailler avec l’IA est la compétence la plus attendue et l’une des plus dures à recruter : il faut la former en interne."
+          "Le JPMorganChase Institute a suivi environ 124 000 petites entreprises américaines entre 2023 et 2025.",
+          "18 mois après le passage à un usage régulier, leur chiffre d’affaires est environ 7 % plus élevé que celui des entreprises qui ont seulement essayé.",
+          "Pour les entreprises de huit ans ou plus, la hausse n’est pas significative : il faut changer ses habitudes."
         ],
-        "src": "Forum économique mondial",
+        "src": "JPMorganChase Institute",
         "d": "3 décembre 2026",
-        "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2027"
+        "url": "https://www.jpmorganchase.com/institute/all-topics/business-growth-and-entrepreneurship/scaling-up-estimating-small-business-financials-after-ai-use"
       },
       {
-        "t": "Plus d’entreprises investissent dans l’IA, moins en voient les gains",
+        "t": "Décisions automatisées : un clic de validation ne suffit pas",
         "m": 3,
         "ideas": [
-          "Selon une enquête de S&P Global auprès de plus de 6 500 entreprises, environ 28 % ont investi dans l’IA en 2026.",
-          "Selon TNGlobal, la part nette de celles qui constatent des gains de productivité recule, de 57 % à 45 %.",
-          "Sans objectif clair ni mesure, la dépense monte et les gains restent invisibles."
+          "La CNIL publie une foire aux questions sur les décisions prises par un logiciel (tri de CV, notation de clients, attribution d’aides).",
+          "Si une décision repose uniquement sur un traitement automatique et a des effets importants, le RGPD impose des garanties.",
+          "Un humain doit pouvoir réellement changer la décision : « une validation purement formelle ne suffit pas »."
         ],
-        "src": "S&P Global",
-        "d": "1er décembre 2026",
-        "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/pmi-special-survey-on-ai"
+        "src": "CNIL",
+        "d": "11 décembre 2026",
+        "url": "https://www.cnil.fr/fr/decisions-automatisees-quelles-regles"
       },
       {
-        "t": "HPE consomme un trimestre de budget IA en un mois",
+        "t": "PME : l’IA vite rentabilisée, mais beaucoup de projets arrêtés",
         "m": 3,
         "ideas": [
-          "La division Hybrid Cloud de HPE (environ 5 000 personnes) a dépassé son budget IA du trimestre dès le premier mois.",
-          "Cause avancée : tout le monde utilise l’IA, sans coordination entre usages et modèles.",
-          "Réponses : orienter chaque demande vers le modèle le plus économique, suivre la dépense par équipe, compter le temps de vérification humaine."
+          "Selon AWS et Techaisle, 52 % des PME qui utilisent l’IA ont rentabilisé leur dépense en moins de six mois.",
+          "71 % des dirigeants ont réduit, suspendu ou arrêté un projet d’IA dans l’année.",
+          "76 % gardent un humain aux commandes quand l’IA agit seule ; étude d’un fournisseur."
         ],
-        "src": "The Register",
-        "d": "4 décembre 2026",
-        "url": "https://www.theregister.com/ai-and-ml/2026/12/04/hpe-hybrid-cloud-biz-burns-through-quarterly-ai-budget-in-a-month/5314206"
+        "src": "AWS",
+        "d": "15 décembre 2026",
+        "url": "https://aws.amazon.com/smart-business/resources-for-smb/smb-ai-returns-trust-gap/"
       }
     ]
   }
